@@ -1,4 +1,4 @@
-# yolov8-object-tracking 
+# yolov-object-tracking 
 
 This is compatible only with `ultralytics==8.0.0`. However, I highly recommend using the latest version of the Ultralytics package and referring to the official Ultralytics codebase here: [GitHub Repository](https://github.com/ultralytics/ultralytics/).
 
