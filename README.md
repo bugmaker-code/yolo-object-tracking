@@ -7,13 +7,13 @@ This is compatible only with `ultralytics==8.0.0`. However, I highly recommend u
 
 - Clone the repository
 ```bash
-https://github.com/RizwanMunawar/yolov8-object-tracking.git
+https://github.com/bugmaker-code/yolo-object-tracking.git
 ```
 
 - Move to the cloned folder
 
 ```bash
-cd yolov-object-tracking
+cd yolo-object-tracking
 ```
 
 - Install the ultralytics package
